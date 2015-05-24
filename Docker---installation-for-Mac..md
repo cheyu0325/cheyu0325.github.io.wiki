@@ -15,7 +15,7 @@
 
 ## Init - Docker :
 1. 初始化與啟動Boot2Docker VM. <br>
-   `$ boot2docker init` <br>
+\n\n   `$ boot2docker init` <br>
    `$ boot2docker start` <br>
    
 2. **通常第一次會看到以下訊息, 這表示環境變量裡面缺少了Docker所必要的設定, 把下列三個export的環境變量加入就行了.** <br>
