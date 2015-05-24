@@ -4,17 +4,28 @@
 ![Docker](https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xtf1/v/t1.0-9/10513521_1502254103342051_1353471172200498215_n.png?oh=a532a765e1fd8b9cdf47b57a5cdbf6f8&oe=560DBF0F&__gda__=1439060903_8b4d27305f8894455a1adf003b88e497)
 
 ## Install - Boot2Docker with PKG file :
-Step 1. **_如果要在Mac上運作docker, 則必須要依賴於Boot2Docker_**, 所以我們的第一步就是先來下載[Boot2Docker](https://github.com/boot2docker/osx-installer/releases/tag/v1.6.2). <br>
-Step 2. 下載並使用Boot2Docker-x.x.x.pkg, 安裝Boot2Docker與Docker. (預設安裝路徑: /usr/local/bin) <br><br>
+1. **_如果要在Mac上運作docker, 則必須要依賴於Boot2Docker_**, 所以我們的第一步就是先來下載[Boot2Docker](https://github.com/boot2docker/osx-installer/releases/tag/v1.6.2). <br>
+2. 下載並使用Boot2Docker-x.x.x.pkg, 安裝Boot2Docker與Docker. (預設安裝路徑: /usr/local/bin) <br><br>
 
 ## Install - Boot2Docker with Homebrew :
-在Terminal中使用Homebrew安裝Boot2Docker與Docker. <br>
-`$ brew install docker` <br>
-`$ brew install boot2docker` <br><br>
+   在Terminal中使用Homebrew安裝Boot2Docker與Docker. <br>
+   `$ brew install docker` <br>
+   `$ brew install boot2docker` <br><br>
 
 ## Init - Docker :
-Step 1. 初始化與啟動Boot2Docker VM. <br>
-`$ boot2docker init` <br>
-`$ boot2docker start` <br>
+1. 初始化與啟動Boot2Docker VM. <br>
+   `$ boot2docker init` <br>
+   `$ boot2docker start` <br>
+   
+2. **通常第一次會看到以下訊息, 這表示環境變量裡面缺少了Docker所必要的設定, 把下列三個export的環境變量加入就行了.** <br>
+   `To connect the Docker client to the Docker daemon, please set:` <br>
+   `   export DOCKER_HOST=tcp://192.168.59.103:2376` <br>
+   `   export DOCKER_CERT_PATH=/Users/Ray/.boot2docker/certs/boot2docker-vm` <br>
+   `   export DOCKER_TLS_VERIFY=1` <br>
 
-`` <br>
+3. 使用command `$ docker version`去檢查是否可看到Docker的版本資訊, 若有出現以下訊息, 即表示安裝完成. <br>
+   接下來就可以使用docker command去下載Image 與操作Container. <br>
+   `Client version: 1.5.0` <br>
+   `Client API version: 1.17` <br>
+   `Go version (client): go1.4.1` <br>
+   `......` <br>
