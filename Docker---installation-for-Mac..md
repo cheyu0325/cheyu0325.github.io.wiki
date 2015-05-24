@@ -9,10 +9,12 @@ Step 2. 下載並使用Boot2Docker-x.x.x.pkg, 安裝Boot2Docker與Docker. (預�
 
 ## Install - Boot2Docker with Homebrew :
 在Terminal中使用Homebrew安裝Boot2Docker與Docker. <br>
-`brew install docker` <br>
-`brew install boot2docker` <br><br>
+`$ brew install docker` <br>
+`$ brew install boot2docker` <br><br>
 
 ## Init - Docker :
-Step 1. 初始化Boot2Docker與Docker. <br>
-`` <br>
+Step 1. 初始化與啟動Boot2Docker VM. <br>
+`$ boot2docker init` <br>
+`$ boot2docker start` <br>
+
 `` <br>
