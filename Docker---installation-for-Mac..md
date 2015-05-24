@@ -9,7 +9,7 @@
    (預設安裝路徑: /usr/local/bin) <br><br>
 
 ## Install - Boot2Docker with Homebrew :
-   在Terminal中使用Homebrew安裝Boot2Docker與Docker. <br>
+1. 在Terminal中使用Homebrew安裝Boot2Docker與Docker. <br>
    `$ brew install docker` <br>
    `$ brew install boot2docker` <br><br>
 
