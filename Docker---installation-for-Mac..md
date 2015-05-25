@@ -29,3 +29,7 @@
    `Client API version: 1.17` <br>
    `Go version (client): go1.4.1` <br>
    `......` <br>
+
+
+## Docker常用指令
+   * Init/Run Image on docker : `docker run ubuntu:12.04` <br>
