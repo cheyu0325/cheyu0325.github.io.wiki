@@ -40,6 +40,6 @@
    * 停止docker container : `docker stop {container_id}` <br>
    * 進入docker container : `docker attach {container_id}` <br>
    * 移除docker container : `docker rm {container_id}` <br>
-   * 轉換container 成為image : `docker commit {container_id} {image_name}` <br>
-   * 將image 另存成file : `docker save -o {save_path} {image_name}` <br>
-   * 將image 載入container : `docker load -i {path_of_file} {file_name}` <br>
+   * 轉換container 成為image : `docker commit {container_id}{image_name}` <br>
+   * 將image 另存成file : `docker save -o {save_path}{image_name}` <br>
+   * 將image 載入container : `docker load -i {path_of_file}{file_name}` <br>
