@@ -32,8 +32,12 @@
 
 
 ## Docker常用指令
-   * 初始化/執行Docker Image : `docker run ubuntu:12.04` <br>
+   * 初始化執行Docker Image : `docker run ubuntu:12.04` <br>
    * 檢查目前有多少Images存在系統中 : `docker images` <br>
    * 執行docker image, 並terminal進入container內的bash : <br>
      `docker run -t -i ubuntu:12.04 bash` <br>
      (-t 在容器中建立了一個終端機，-i 建立與容器標準輸入的互動連結)
+   * 啟動docker container : `docker start {container_id}` <br>
+   * 停止docker container : `docker stop {container_id}` <br>
+   * 進入docker container : `docker attach {container_id}` <br>
+   * 移除docker container : `docker rm {container_id}` <br>
