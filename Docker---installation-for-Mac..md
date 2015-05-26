@@ -45,6 +45,7 @@
    * 離開docker container : 先[Ctrl + P], 再[Ctrl + Q] <br>
    * 離開docker container : exit (關閉Container, 捨棄當下所有的修改)<br>
    * 移除docker container : `docker rm {container_id}` <br>
-   * 轉換container 成為image : `docker commit -m="" -a="" {container_id} {new_image_repository_name}` <br>
+   * 轉換container 成為image : <br>
+     `docker commit -m="" -a="" {container_id} {new_image_repository_name}` <br>
    * 將image 另存成file : `docker save -o {save_path}{image_name}` <br>
    * 將image 載入container : `docker load -i {path_of_file}{file_name}` <br>
