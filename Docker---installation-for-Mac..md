@@ -35,7 +35,8 @@
    * 初始化執行Docker Image : `docker run ubuntu:12.04` <br>
    * 檢查目前有多少Images存在系統中 : `docker images` <br>
    * 執行docker image, 並terminal進入container內的bash : <br>
-     `docker run -t -i {image_name} bash` <br>
+     `docker run -t -i {image_repository:image_tag} bash` <br>
+   * 移除docker image : `docker rmi {image_id}` <br>
    * 檢查目前系統中全部container的狀態 : `docker ps -a` <br>
    * 檢查目前系統中正在運行的container : `docker ps` <br>
    * 啟動docker container : `docker start {container_id}` <br>
