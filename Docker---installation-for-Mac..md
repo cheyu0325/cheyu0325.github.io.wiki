@@ -42,7 +42,7 @@
    * 停止docker container : `docker stop {container_id}` <br>
    * 進入docker container : `docker attach {container_id}` <br>
    * 離開docker container : 先[Ctrl + P], 再[Ctrl + Q] <br>
-   * 離開docker container : exit (關閉Container, 不保存當下任何修改)<br>
+   * 離開docker container : exit (關閉Container, 捨棄當下所有的修改)<br>
    * 移除docker container : `docker rm {container_id}` <br>
    * 轉換container 成為image : `docker commit {container_id}{image_name}` <br>
    * 將image 另存成file : `docker save -o {save_path}{image_name}` <br>
