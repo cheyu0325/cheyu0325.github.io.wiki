@@ -41,7 +41,7 @@
    * 啟動docker container : `docker start {container_id}` <br>
    * 停止docker container : `docker stop {container_id}` <br>
    * 進入docker container : `docker attach {container_id}` <br>
-   * 離開docker container : 先[Ctrl + P], 再[Ctrl + Q] (不關閉Container)<br>
+   * 離開docker container : 先[Ctrl + P], 再[Ctrl + Q]  (不關閉Container)<br>
    * 離開docker container : exit (關閉Container)<br>
    * 移除docker container : `docker rm {container_id}` <br>
    * 轉換container 成為image : `docker commit {container_id}{image_name}` <br>
