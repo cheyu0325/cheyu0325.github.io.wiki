@@ -36,6 +36,8 @@
    * 檢查目前有多少Images存在系統中 : `docker images` <br>
    * 執行docker image, 並terminal進入container內的bash : <br>
      `docker run -t -i {image_name} bash` <br>
+   * 檢查目前系統中全部container的狀態 : `docker ps -a` <br>
+   * 檢查目前系統中正在運行的container : `docker ps` <br>
    * 啟動docker container : `docker start {container_id}` <br>
    * 停止docker container : `docker stop {container_id}` <br>
    * 進入docker container : `docker attach {container_id}` <br>
