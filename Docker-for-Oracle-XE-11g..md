@@ -9,7 +9,7 @@
    `docker run -d -p 49160:22 -p 49161:1521 -p 49162:8080 cheyu0325/docker-oracle-xe-11g`
 
 3. Connect to the oracle db with following setting : <br>
-   > hostname: localhost (Env DOCKER_HOST: tcp_ip)<br>
+   > hostname: localhost  (env setting docker_host: tcp_ip)<br>
    > port: 49161 <br>
    > sid: xe <br>
    > username: system <br>
