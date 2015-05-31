@@ -40,6 +40,8 @@
    * 檢查目前系統中全部container的狀態 : `docker ps -a` <br>
    * 檢查目前系統中正在運行的container : `docker ps` <br>
    * 啟動docker container : `docker start {container_id}` <br>
+   * 指定守護狀態下背景啟動docker container : <br>
+`docker run -d {image_repository:image_tag} /bin/sh -c "while true; do echo hello world; sleep 1; done"`
    * 停止docker container : `docker stop {container_id}` <br>
    * 進入docker container : `docker attach {container_id}` <br>
    * 離開docker container : 先[Ctrl + P], 再[Ctrl + Q] <br>
