@@ -1,5 +1,5 @@
 ## Introduce
-本版的docker image引用了mysql repository的 [mysql / mysql-server](https://registry.hub.docker.com/u/mysql/mysql-server/) image, 內容經過個人需求再加以調整.
+本版的docker image引用了mysql repository的 [mysql/mysql-server](https://registry.hub.docker.com/u/mysql/mysql-server/) image, 內容經過個人需求再加以調整.
 
 ## How-To: Install and Use
 1. Pull docker image of mysql 5.6. <br>
