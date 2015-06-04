@@ -6,7 +6,7 @@
    `docker pull cheyu0325/docker-oracle-xe-11g`
 
 2. Init and run the container with port 49160, 49161 and 49162. <br>
-   `docker run -d -p 49160:22 -p 49161:1521 -p 49162:8080 cheyu0325/docker-oracle-xe-11g`
+   `docker run --name {your_container_name} -d -p 49160:22 -p 49161:1521 -p 49162:8080 cheyu0325/docker-oracle-xe-11g`
 
 3. Connect to the oracle db with following setting : <br>
    (env setting docker_host_tcp_ip = connect_ip)
