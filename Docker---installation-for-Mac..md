@@ -32,9 +32,9 @@
 
 
 ## Docker常用指令
-   * 初始化執行Docker Image : `docker run ubuntu:12.04` <br>
+   * 初始化並執行Docker Image : `docker run ubuntu:12.04` <br>
    * 檢查目前有多少Images存在系統中 : `docker images` <br>
-   * 執行docker image, 並terminal進入container內的bash : <br>
+   * 執行docker image, 並初始化一個全新的container, 進入內部的bash : <br>
      `docker run -t -i {image_repository:image_tag} bash` <br>
    * 移除docker image : `docker rmi {image_id}` <br>
    * 檢查目前系統中全部container的狀態 : `docker ps -a` <br>
