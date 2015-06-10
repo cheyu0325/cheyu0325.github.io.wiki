@@ -6,4 +6,4 @@ Welcome to the Ray`s wiki!
 * [Docker for MySQL 5.6](https://github.com/cheyu0325/cheyu0325.github.io/wiki/Docker-for-MySQL-5.6) <br>
 
 ### Database
-* Oracle setting <br>
+* Oracle Environment Setting <br>
