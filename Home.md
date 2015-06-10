@@ -7,3 +7,4 @@ Welcome to the Ray`s wiki!
 
 ### Database
 * Oracle Environment Setting <br>
+* MongoDB Environment Setting <br>
